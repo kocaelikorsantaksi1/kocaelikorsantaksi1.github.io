@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Kocaeli Korsan Taksi | Sabiha Gökçen, Gebze ve İzmit</title>
+  <link href="https://kocaelikorsantaksi1.github.io/" rel="alternate" type="text/html"/>
+  <link href="https://kocaelikorsantaksi1.github.io/atom.xml" rel="self" type="application/atom+xml"/>
+  <link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
+  <id>https://kocaelikorsantaksi1.github.io/</id>
+  <updated>2026-12-12T00:00:00Z</updated>
+  <author><name>Kocaeli Korsan Taksi</name></author>
+  <entry>
+    <title>Kocaeli Korsan Taksi | Sabiha Gökçen, Gebze ve İzmit</title>
+    <link href="https://kocaelikorsantaksi1.github.io/" rel="alternate" type="text/html"/>
+    <id>https://kocaelikorsantaksi1.github.io/</id>
+    <updated>2026-12-12T00:00:00Z</updated>
+    <summary>Kocaeli korsan taksi: Sabiha Gökçen Havalimanı İzmit'ten 69 km, Gebze ve Dilovası sanayi bölgeleri, tersaneler, Kartepe, Maşukiye ve Kandıra yolu. 7/24.</summary>
+  </entry>
+</feed>
